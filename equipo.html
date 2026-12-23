@@ -19,65 +19,65 @@ p{margin:0 0 12px;color:var(--soft)}
 section{padding:72px 0}
 html{scroll-padding-top:72px;scroll-behavior:smooth}
 [data-lang=es] .en,[data-lang=en] .es{display:none!important}
-/* ===== Tema intermedio: blanco, azul marino, dorado y toques de rojo ===== */
-:root{color-scheme:light;--bg:#FFFFFF;--card:#F2F6FA;--ink:#0B2545;--soft:#46566B;--line:#D9E2EB;--navy:#0B2545;--sea:#1D5FA7;--gold:#C9A86A;--red:#D62828}
-body{background:#fff;color:#0B2545}
-body h1,body h2,body h3{color:#0B2545}
+/* ===== Tema logo: blanco, azul marino del escudo, azul piedra y rojo boya ===== */
+:root{color-scheme:light;--bg:#FFFFFF;--card:#EEF3F8;--ink:#00223B;--soft:#46566B;--line:#D9E2EB;--navy:#00223B;--sea:#2C5D8F;--gold:#2C5D8F;--red:#B0262A}
+body{background:#fff;color:#00223B}
+body h1,body h2,body h3{color:#00223B}
 body p{color:#46566B}
 /* cabecera blanca con filo rojo */
-body header{background:#fff;color:#0B2545;border-bottom:3px solid #D62828;box-shadow:0 2px 12px rgba(11,37,69,.06)}
-body .logo{color:#0B2545}body .logo img{border:1px solid #D9E2EB}
-body nav a{color:#46566B}body nav a:hover,body nav a:focus-visible{color:#0B2545}
-body nav a[aria-current=page]{color:#0B2545;box-shadow:inset 0 -3px 0 #C9A86A}
+body header{background:#fff;color:#00223B;border-bottom:3px solid #00223B;box-shadow:0 2px 12px rgba(0,34,59,.06)}
+body .logo{color:#00223B}body .logo img{border:1px solid #D9E2EB}
+body nav a{color:#46566B}body nav a:hover,body nav a:focus-visible{color:#00223B}
+body nav a[aria-current=page]{color:#00223B;box-shadow:inset 0 -3px 0 #2C5D8F}
 body .lang{border-color:#D9E2EB}body .lang button{color:#46566B}
-body .lang button[aria-pressed=true]{background:#0B2545;color:#fff}
+body .lang button[aria-pressed=true]{background:#00223B;color:#fff}
 /* portada con foto y degradado azul */
-body .hero::after{background:linear-gradient(90deg,rgba(11,37,69,.9) 0%,rgba(11,37,69,.55) 40%,rgba(11,37,69,0) 72%),linear-gradient(0deg,rgba(11,37,69,.8),rgba(11,37,69,0) 45%)}
+body .hero::after{background:linear-gradient(90deg,rgba(0,34,59,.9) 0%,rgba(0,34,59,.55) 40%,rgba(0,34,59,0) 72%),linear-gradient(0deg,rgba(0,34,59,.8),rgba(0,34,59,0) 45%)}
 body .hero h1{color:#fff}body .hero p{color:#E6EEF6}
-body .hero .eyebrow{display:block;color:#C9A86A;font-weight:700;font-size:14px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:12px}
-@media(max-width:600px){body .hero::after{background:linear-gradient(0deg,rgba(11,37,69,.95) 32%,rgba(11,37,69,.15) 75%)}}
+body .hero .eyebrow{display:block;color:#B9CDE3;font-weight:700;font-size:14px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:12px}
+@media(max-width:600px){body .hero::after{background:linear-gradient(0deg,rgba(0,34,59,.95) 32%,rgba(0,34,59,.15) 75%)}}
 /* botones rojos */
-body .btn,body .cform .btn{background:#D62828;color:#fff}
-body .btn:hover,body .cform .btn:hover{background:#B71F1F}
+body .btn,body .cform .btn{background:#B0262A;color:#fff}
+body .btn:hover,body .cform .btn:hover{background:#8E1E22}
 /* secciones */
 body .club,body .boat,body .season,body .brand,body .team#historia{background:#fff}
-body .acts,body .boya,body .contact,body .explore,body .team#equipo{background:#F2F6FA;color:#0B2545}
-body .acts h2,body .boya h2,body .acts h3,body .acts .rh{color:#0B2545}
+body .acts,body .boya,body .contact,body .explore,body .team#equipo{background:#EEF3F8;color:#00223B}
+body .acts h2,body .boya h2,body .acts h3,body .acts .rh{color:#00223B}
 body .acts p,body .boya p,body .regs span{color:#46566B}
-body .card{background:#F2F6FA;border-top:4px solid #C9A86A}
-body .acts .card{background:#fff;border-top-color:#1D5FA7;box-shadow:0 1px 3px rgba(11,37,69,.06)}
-body .regs div{background:#fff;border-left:4px solid #C9A86A}
-body .regs b{color:#0B2545}
+body .card{background:#EEF3F8;border-top:4px solid #2C5D8F}
+body .acts .card{background:#fff;border-top-color:#2C5D8F;box-shadow:0 1px 3px rgba(0,34,59,.06)}
+body .regs div{background:#fff;border-left:4px solid #2C5D8F}
+body .regs b{color:#00223B}
 /* colabora: la única banda oscura */
-body .spon{background:#0B2545}
+body .spon{background:#00223B}
 body .spon h2,body .spon h3{color:#fff}
-body .spon p{color:#C8D6E5}body .spon .intro{color:#E6EEF6}
-body .spon .card{background:#14315C;border-top:4px solid #C9A86A}
+body .spon p{color:#C5D3E3}body .spon .intro{color:#E6EEF6}
+body .spon .card{background:#0C325D;border-top:4px solid #2C5D8F}
 /* flota */
-body .fleet article{background:#F2F6FA}
-body .fleet .t{color:#D62828}
+body .fleet article{background:#EEF3F8}
+body .fleet .t{color:#2C5D8F}
 /* boya */
-body .boya .num{color:#D62828}
-body .band14 a{background:linear-gradient(0deg,rgba(11,37,69,.9),rgba(11,37,69,0))}
+body .boya .num{color:#B0262A}
+body .band14 a{background:linear-gradient(0deg,rgba(0,34,59,.9),rgba(0,34,59,0))}
 /* imagen */
-body .brand figure{background:#F2F6FA}
+body .brand figure{background:#EEF3F8}
 /* historia y equipo */
-body .facts2 div{background:#F2F6FA;border-left:4px solid #C9A86A}
-body .facts2 b{color:#1D5FA7}
-body .junta div{background:#fff;border-top:4px solid #1D5FA7;box-shadow:0 1px 3px rgba(11,37,69,.06)}
-body .junta em{color:#D62828}
+body .facts2 div{background:#EEF3F8;border-left:4px solid #2C5D8F}
+body .facts2 b{color:#2C5D8F}
+body .junta div{background:#fff;border-top:4px solid #2C5D8F;box-shadow:0 1px 3px rgba(0,34,59,.06)}
+body .junta em{color:#2C5D8F}
 /* temporada */
-body .big{color:#1D5FA7}
-body .steps li.hl b{color:#D62828}
+body .big{color:#2C5D8F}
+body .steps li.hl b{color:#B0262A}
 /* explorar */
-body .exg a{background:#fff;border-top:4px solid #C9A86A;box-shadow:0 1px 3px rgba(11,37,69,.06)}
-body .exg a:hover h3,body .exg a:focus-visible h3{color:#D62828}
+body .exg a{background:#fff;border-top:4px solid #2C5D8F;box-shadow:0 1px 3px rgba(0,34,59,.06)}
+body .exg a:hover h3,body .exg a:focus-visible h3{color:#2C5D8F}
 /* contacto */
-body .contact a.c{background:#fff;border-left:5px solid #C9A86A}
-body .cform{background:#fff;border-top:5px solid #C9A86A}
+body .contact a.c{background:#fff;border-left:5px solid #2C5D8F}
+body .cform{background:#fff;border-top:5px solid #2C5D8F}
 body .cform input,body .cform select,body .cform textarea{background:#fff}
 /* pie */
-body footer{background:#0B2545;color:#C8D3E0;border-top:4px solid #D62828}
+body footer{background:#00223B;color:#C8D3E0;border-top:4px solid #B0262A}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -92,7 +92,7 @@ nav a:hover,nav a:focus-visible{color:#fff}
 .lang{display:flex;border:1px solid #2C3F66;border-radius:6px;overflow:hidden;flex:none}
 .lang button{background:none;border:0;color:#BFD0E0;font:600 14px 'Public Sans',sans-serif;padding:0 12px;min-height:40px;cursor:pointer}
 .lang button[aria-pressed=true]{background:#C9A86A;color:#14213D}
-nav a{flex:none}nav a[aria-current=page]{color:#0B2545;box-shadow:inset 0 -3px 0 #C9A86A}
+nav a{flex:none}nav a[aria-current=page]{color:#0B2545;box-shadow:inset 0 -3px 0 #2C5D8F}
 @media(max-width:900px){header .wrap{flex-wrap:wrap;gap:0 12px;padding-top:6px}nav{order:3;width:100%;gap:18px;scrollbar-width:none;padding-bottom:2px}nav::-webkit-scrollbar{display:none}nav a{padding:12px 0;font-size:15px;flex:none}}
 </style>
 <header><div class="wrap">
