@@ -97,7 +97,13 @@ nav a{flex:none}nav a[aria-current=page]{color:#fff;box-shadow:inset 0 -3px 0 #C
 </div></section>
 
 <style>
-.contact .box{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:center}
+.contact .box{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start}
+.cform{display:grid;gap:8px;background:var(--card);padding:24px;border-top:5px solid var(--gold)}
+.cform label{font-weight:600;font-size:15px;color:var(--ink);margin-top:6px}
+.cform input,.cform select,.cform textarea{font:16px 'Public Sans',Arial,sans-serif;padding:12px 14px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);width:100%;min-height:48px}
+.cform input:focus-visible,.cform select:focus-visible,.cform textarea:focus-visible{outline:3px solid var(--sea);outline-offset:1px}
+.cform .btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;background:#C9A86A;color:#14213D;font:700 16px 'Public Sans',Arial,sans-serif;border:0;border-radius:6px;cursor:pointer;justify-self:start;margin-top:10px}.cform .btn:focus-visible{outline:3px solid var(--sea);outline-offset:2px}
+.cform .ok{color:var(--ink);font-weight:600;margin:8px 0 0}
 .contact .lines{display:grid;gap:12px}
 .contact a.c{display:flex;align-items:center;min-height:56px;padding:0 20px;background:var(--card);border-left:5px solid var(--gold);color:var(--ink);text-decoration:none;font-weight:700;font-size:19px;overflow-wrap:anywhere}
 .contact a.c:focus-visible{outline:3px solid var(--sea)}
@@ -108,12 +114,33 @@ nav a{flex:none}nav a[aria-current=page]{color:#fff;box-shadow:inset 0 -3px 0 #C
 <section class="contact" id="contacto"><div class="wrap"><div class="box">
 <div>
 <h2><span class="es">¿Navegamos juntos?</span><span class="en">Shall we sail together?</span></h2>
-<p class="es">Escríbenos y te contamos cómo sumarte al proyecto.</p>
-<p class="en">Email us and we will tell you how to join the project.</p>
-</div>
-<div class="lines">
+<p class="es">Escríbenos y te contamos cómo sumarte al proyecto: como patrocinador, colaborador o tripulante.</p>
+<p class="en">Write to us and we will tell you how to join the project: as a sponsor, partner or crew.</p>
+<div class="lines" style="margin-top:20px">
 <a class="c" href="mailto:gestion@cdlacatorce.com"><span><small class="es">Correo</small><small class="en">Email</small>gestion@cdlacatorce.com</span></a>
 </div>
+</div>
+<form class="cform" id="cform" action="https://formsubmit.co/gestion@cdlacatorce.com" method="POST">
+<input type="hidden" name="_subject" value="Nuevo mensaje desde cdlacatorce.com">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_next" value="https://cdlacatorce.com/contacto.html?enviado=1">
+<input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+<label for="f-nombre"><span class="es">Nombre</span><span class="en">Name</span></label>
+<input id="f-nombre" name="nombre" type="text" required autocomplete="name">
+<label for="f-email"><span class="es">Correo electrónico</span><span class="en">Email</span></label>
+<input id="f-email" name="email" type="email" required autocomplete="email">
+<label for="f-motivo"><span class="es">Me interesa</span><span class="en">I’m interested in</span></label>
+<select id="f-motivo" name="motivo">
+<option value="Patrocinio" data-en="Sponsorship">Patrocinio</option>
+<option value="Colaboración" data-en="Partnership">Colaboración</option>
+<option value="Navegar con el club" data-en="Sailing with the club">Navegar con el club</option>
+<option value="Otro" data-en="Other">Otro</option>
+</select>
+<label for="f-mensaje"><span class="es">Mensaje</span><span class="en">Message</span></label>
+<textarea id="f-mensaje" name="mensaje" rows="5" required></textarea>
+<button type="submit" class="btn"><span class="es">Enviar mensaje</span><span class="en">Send message</span></button>
+<p class="ok" id="f-ok" hidden><span class="es">¡Gracias! Hemos recibido tu mensaje y te responderemos pronto.</span><span class="en">Thank you! We have received your message and will reply soon.</span></p>
+</form>
 </div></div></section>
 
 <style>
@@ -184,6 +211,8 @@ document.getElementById('b-en').addEventListener('click',()=>setLang('en'));
 let saved=null;try{saved=localStorage.getItem('lang')}catch(e){}
 if(saved==='en')setLang('en');
 }
+{const sel=document.getElementById('f-motivo');if(sel){const upd=()=>{const en=document.documentElement.dataset.lang==='en';for(const o of sel.options){o.dataset.es=o.dataset.es||o.textContent;o.textContent=en?o.dataset.en:o.dataset.es}};upd();new MutationObserver(upd).observe(document.documentElement,{attributes:true,attributeFilter:['data-lang']})}
+if(/[?&]enviado=1/.test(location.search)){const ok=document.getElementById('f-ok');if(ok){ok.hidden=false;ok.scrollIntoView({block:'center'})}}}
 </script>
 </body>
 </html>
