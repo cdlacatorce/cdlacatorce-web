@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="es" data-lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Club Náutico La Catorce</title>
+<meta name="claude:search" content="Bilingual Spanish and English website for a small sailing club in Santander that races a J/80 boat. Visitors read about the club, its values, crew, boat, 2027 season and ways to sponsor, and find an email and phone to get in touch. Navy and sand palette with a large photo of the boat under sail, like a sports club landing page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400..700&family=Public+Sans:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#F5F2EC,#0F1930);--card:light-dark(#FBFAF7,#18264A);--ink:light-dark(#14213D,#F1EEE7);--soft:light-dark(#4A5568,#BFD0E0);--line:light-dark(#DCD6CA,#2C3F66);--navy:#14213D;--sea:light-dark(#2B6CA3,#7FB3E0);--gold:#C9A86A}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 'Public Sans',Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Oswald,'Arial Narrow',Arial,sans-serif;font-weight:600;line-height:1.05;margin:0}
+h2{font-size:clamp(32px,5vw,48px);text-transform:uppercase;margin-bottom:20px}
+h3{font-size:22px;margin-bottom:6px}
+p{margin:0 0 12px;color:var(--soft)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+section{padding:72px 0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+[data-lang=es] .en,[data-lang=en] .es{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:#14213D;color:#F5F2EC}
+header .wrap{display:flex;align-items:center;gap:16px;min-height:60px}
+.logo{display:flex;align-items:center;gap:10px;font-family:Oswald,Arial,sans-serif;font-size:22px;font-weight:600;text-transform:uppercase;color:#F5F2EC;text-decoration:none;margin-right:auto}.logo img{border-radius:50%;background:#fff}
+nav{display:flex;gap:4px;overflow-x:auto}
+nav a{color:#BFD0E0;text-decoration:none;font-size:15px;padding:10px 10px;white-space:nowrap}
+nav a:hover,nav a:focus-visible{color:#fff}
+.lang{display:flex;border:1px solid #2C3F66;border-radius:6px;overflow:hidden;flex:none}
+.lang button{background:none;border:0;color:#BFD0E0;font:600 14px 'Public Sans',sans-serif;padding:0 12px;min-height:40px;cursor:pointer}
+.lang button[aria-pressed=true]{background:#C9A86A;color:#14213D}
+@media(max-width:820px){nav{display:none}}
+</style>
+<header><div class="wrap">
+<a class="logo" href="#inicio"><img src="logo.jpg" alt="" width="40" height="40">La Catorce</a>
+<nav aria-label="Secciones">
+<a href="#club"><span class="es">El club</span><span class="en">The club</span></a>
+<a href="#barco"><span class="es">Flota</span><span class="en">Fleet</span></a>
+<a href="#equipo"><span class="es">Historia</span><span class="en">Our story</span></a>
+<a href="#temporada"><span class="es">Temporada 2027</span><span class="en">2027 season</span></a>
+<a href="#colabora"><span class="es">Colabora</span><span class="en">Sponsor us</span></a>
+<a href="#contacto"><span class="es">Contacto</span><span class="en">Contact</span></a>
+</nav>
+<div class="lang" role="group" aria-label="Idioma / Language">
+<button id="b-es" aria-pressed="true">ES</button><button id="b-en" aria-pressed="false">EN</button>
+</div>
+</div></header>
+
+<style>
+.hero{position:relative;background:#14213D;color:#F5F2EC;padding:0;min-height:min(86vh,760px);display:flex;align-items:flex-end;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,33,61,.95) 0%,rgba(20,33,61,.7) 38%,rgba(20,33,61,0) 70%),linear-gradient(0deg,rgba(20,33,61,.9),rgba(20,33,61,0) 45%)}
+.hero .wrap{position:relative;z-index:1;padding-bottom:64px;padding-top:120px;width:100%}
+.hero small{display:block;color:#C9A86A;font-weight:600;font-size:15px;margin-bottom:10px}
+.hero h1{font-size:clamp(56px,11vw,120px);text-transform:uppercase}
+.hero p{color:#E4ECF4;font-size:clamp(17px,2.2vw,21px);max-width:30em;margin:18px 0 26px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;background:#C9A86A;color:#14213D;font-weight:700;text-decoration:none;border-radius:6px}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:2px}
+@media(max-width:600px){.hero::after{background:linear-gradient(0deg,rgba(20,33,61,.96) 30%,rgba(20,33,61,.2) 75%)}.hero img{object-position:55% 30%}}
+</style>
+<section class="hero" id="inicio">
+<img src="alalunga_spi.jpg" alt="Barco del club con el spinnaker frente al palacio de la Magdalena" width="1600" height="1065">
+<div class="wrap">
+<small>Club Náutico · Santander</small>
+<h1>La Catorce</h1>
+<p class="es">Vela de competición desde Santander. Un equipo, un barco y una forma de navegar: llevando Cantabria al mar.</p>
+<p class="en">Competitive sailing from Santander. One crew, one boat and one way of sailing: taking Cantabria out to sea.</p>
+<a class="btn" href="#contacto"><span class="es">¿Navegamos juntos?</span><span class="en">Sail with us</span></a>
+</div>
+</section>
+
+<style>
+.club .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px}
+.club .lead{font-size:20px;color:var(--ink)}
+.vals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:40px}
+.card{background:var(--card);border-top:5px solid var(--sea);padding:22px 22px 18px}
+.vals .card{border-top-color:var(--gold)}
+@media(max-width:820px){.club .grid{grid-template-columns:1fr;gap:8px}.vals{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.vals{grid-template-columns:1fr}}
+</style>
+<section class="club" id="club"><div class="wrap">
+<h2><span class="es">Un club pequeño con alma de equipo grande</span><span class="en">A small club with a big team spirit</span></h2>
+<div class="grid">
+<div>
+<p class="lead es">La Catorce nace en Santander de un grupo de amigos que llevaban años compartiendo barco y decidieron dar forma a lo que ya eran: un equipo.</p>
+<p class="lead en">La Catorce was born in Santander from a group of friends who had shared a boat for years and decided to give a name to what they already were: a team.</p>
+</div>
+<div>
+<p class="es">Somos un club náutico de Santander, inscrito como Club Deportivo Elemental La Catorce (n.º 3415) en el Registro de Entidades Deportivas de Cantabria. Competimos en la clase internacional J/80 con el SPACO (ESP-946). Detrás hay siete regatistas con más de diez años de experiencia en vela de altura y crucero.</p>
+<p class="en">We are a sailing club from Santander, registered as Club Deportivo Elemental La Catorce (no. 3415) with the Cantabria Register of Sports Entities. We race in the international J/80 class with SPACO (ESP-946), backed by seven sailors with more than ten years of offshore and cruiser racing experience.</p>
+</div>
+</div>
+<div class="vals" id="vals"></div>
+</div></section>
+
+<style>
+.acts{background:#14213D;color:#F1EEE7}
+.acts h2{color:#F5F2EC}
+.acts .row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.acts .card{background:#1C2E52;border-top-color:#C9A86A}
+.acts h3{color:#F5F2EC}.acts p{color:#BFD0E0}
+.actimg{display:block;width:100%;height:clamp(220px,40vw,460px);object-fit:cover;object-position:50% 60%;margin-top:24px}.acts .rh{color:#F5F2EC;font-size:26px;margin:44px 0 14px}.regs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.regs div{border-left:4px solid #C9A86A;padding:10px 14px;background:#1C2E52}.regs b{display:block;color:#F5F2EC;font-family:Oswald,Arial,sans-serif;font-weight:500;font-size:18px}.regs span{color:#BFD0E0;font-size:14.5px}
+@media(max-width:900px){.regs{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.regs{grid-template-columns:1fr}}
+@media(max-width:900px){.acts .row{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.acts .row{grid-template-columns:1fr}}
+</style>
+<section class="acts"><div class="wrap">
+<h2><span class="es">Qué hacemos</span><span class="en">What we do</span></h2>
+<div class="row" id="acts"></div>
+<h3 class="rh"><span class="es">Regatas en las que competimos</span><span class="en">Regattas we race</span></h3>
+<div class="regs" id="regs"></div>
+<img class="actimg" src="vaurien_flota.jpg" alt="Flota de Vaurien regateando en la bahía, con el ESP-35816 en cabeza" loading="lazy">
+</div></section>
+
+<style>
+.boat .grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:48px;align-items:center}
+.boat img{width:100%;height:auto;aspect-ratio:659/466;object-fit:cover;display:block}
+table{border-collapse:collapse;width:100%;margin-top:16px}
+td{padding:12px 0;border-bottom:1px solid var(--line)}
+td+td{text-align:right;font-weight:700;color:var(--ink)}
+.fl{max-width:46em;margin-bottom:24px}.fleet{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}.fleet article{background:var(--card)}.fleet img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}.fleet div{padding:18px 20px 20px}.fleet .t{font-family:Oswald,Arial,sans-serif;color:var(--sea);margin-bottom:8px}
+@media(max-width:900px){.fleet{grid-template-columns:1fr}}
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}.gal img{aspect-ratio:3/2}
+@media(max-width:820px){.boat .grid{grid-template-columns:1fr;gap:24px}}
+</style>
+<section class="boat" id="barco"><div class="wrap">
+<h2><span class="es">Nuestra flota</span><span class="en">Our fleet</span></h2>
+<p class="es fl">Competimos en monotipo, en crucero IRC y en vela ligera. Además de los socios, contamos con más tripulantes que regatean con nosotros en el resto de barcos.</p>
+<p class="en fl">We race one-design, IRC cruisers and dinghies. Beyond our members, more sailors join us across the fleet.</p>
+<div class="fleet" id="fleet"></div>
+</div></section>
+
+<style>
+.brand .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;align-items:center}
+.brand figure{margin:0;background:var(--card);padding:12px;height:100%}
+.brand img{width:100%;height:220px;object-fit:contain;display:block;background:#fff}
+.brand figcaption{font-size:14px;color:var(--soft);margin-top:8px;text-align:center}
+@media(max-width:900px){.brand .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="brand"><div class="wrap">
+<h2><span class="es">Nuestra imagen</span><span class="en">Our colours</span></h2>
+<p class="es" style="max-width:46em;margin-bottom:24px">Nuestro escudo es una baliza con el número 14 sobre el mar de la bahía. Lo llevamos en el banderín, en el barco y en la equipación del equipo.</p>
+<p class="en" style="max-width:46em;margin-bottom:24px">Our crest is a channel beacon bearing the number 14 over the waters of the bay. It flies on our burgee and goes on the boat and the team kit.</p>
+<div class="grid">
+<figure><img src="logo.jpg" alt="Escudo del club: baliza roja con el número 14" loading="lazy"><figcaption><span class="es">Escudo</span><span class="en">Crest</span></figcaption></figure>
+<figure><img src="banderin.jpg" alt="Banderín del club" loading="lazy"><figcaption><span class="es">Banderín</span><span class="en">Burgee</span></figcaption></figure>
+<figure><img src="polo_logo.jpg" alt="Polo blanco con el escudo del club" loading="lazy"><figcaption><span class="es">Polo de tierra</span><span class="en">Shore polo</span></figcaption></figure>
+<figure><img src="chaqueta.jpg" alt="Chaqueta de regata azul marino con el banderín" loading="lazy"><figcaption><span class="es">Chaqueta de regata</span><span class="en">Race jacket</span></figcaption></figure>
+</div>
+</div></section>
+
+<style>
+.team{background:var(--card)}
+.people{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.person{background:var(--bg);padding:26px;border-top:5px solid var(--sea)}
+.person .role{font-family:Oswald,Arial,sans-serif;color:var(--sea);font-size:17px;margin-bottom:12px}
+.person ul{margin:0;padding-left:18px;color:var(--soft);font-size:15.5px}
+.person li{margin-bottom:6px}
+.wins{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:28px 0 0}
+.win{background:var(--bg);padding:16px 18px;border-left:4px solid var(--gold)}
+.win b{display:block;font-family:Oswald,Arial,sans-serif;font-size:30px;line-height:1;color:var(--sea);margin-bottom:6px}
+.win span{font-size:15px;color:var(--soft)}
+.junta{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:36px}.junta div{background:var(--bg);padding:18px 18px;border-top:4px solid var(--sea)}.junta b{display:block;color:var(--ink);font-size:16px;line-height:1.3}.junta em{display:block;font-style:normal;font-family:Oswald,Arial,sans-serif;color:var(--sea);font-size:15px;margin:4px 0 6px}.junta span{font-size:14.5px;color:var(--soft)}
+@media(max-width:900px){.junta{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.story{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:48px;align-items:start}.story p{font-size:17px}.facts2{display:grid;gap:12px}.facts2 div{background:var(--bg);padding:18px 20px;border-left:4px solid var(--gold)}.facts2 b{display:block;font-family:Oswald,Arial,sans-serif;font-size:40px;line-height:1;color:var(--sea);margin-bottom:6px}.facts2 span{color:var(--soft);font-size:15px}
+@media(max-width:820px){.story{grid-template-columns:1fr;gap:20px}}
+.team h3.sub{margin-top:44px;font-size:24px}
+@media(max-width:900px){.people{grid-template-columns:1fr}.wins{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.wins{grid-template-columns:1fr}}
+</style>
+<section class="team" id="equipo"><div class="wrap">
+<h2><span class="es">Nuestra historia</span><span class="en">Our story</span></h2>
+<div class="story">
+<div>
+<p class="es">Todo empezó en los pantalanes de Puertochico, entre café y café antes de las regatas de los sábados. Unos venían de la vela ligera, otros del crucero y alguno de la montaña, pero todos acababan hablando de lo mismo: de la próxima salida, del viento que entraba por la bahía y de lo bien que salía una maniobra cuando la tripulación se entendía sin decir nada.</p>
+<p class="es">Después de muchas temporadas compartiendo barco, decidimos dar el paso y ponerle nombre a lo que ya éramos. Así nació La Catorce: un club pequeño, hecho entre amigos, con un J/80 y una idea muy clara. Competir con exigencia, disfrutar del mar y llevar Cantabria a cada regata, del Cantábrico a los Picos de Europa.</p>
+<p class="en">It all started on the pontoons of Puertochico, over coffee before the Saturday races. Some of us came from dinghy sailing, others from cruiser racing and one or two from the mountains, but we always ended up talking about the same things: the next outing, the wind coming into the bay and how good a manoeuvre feels when the crew moves as one.</p>
+<p class="en">After many seasons sharing a boat, we decided to give a name to what we already were. That is how La Catorce was born: a small club, built among friends, with a J/80 and a clear idea. Race hard, enjoy the sea and take Cantabria to every regatta, from the Cantabrian Sea to the Picos de Europa.</p>
+</div>
+<div class="facts2">
+<div><b>7</b><span class="es">socios fundadores</span><span class="en">founding members</span></div>
+<div><b>+10</b><span class="es">años de experiencia media en altura y crucero</span><span class="en">years of average offshore and cruiser experience</span></div>
+<div><b>3</b><span class="es">barcos: J/80, crucero IRC y vela ligera</span><span class="en">boats: J/80, IRC cruiser and dinghy</span></div>
+</div>
+</div>
+<h3 class="sub"><span class="es">Quién es quién</span><span class="en">Who’s who</span></h3>
+<p class="es">Además de los socios, contamos con más tripulantes que regatean con nosotros en toda la flota.</p><p class="en">Beyond our members, more sailors race with us across the fleet.</p>
+<div class="junta" id="junta"></div>
+</div></section>
+
+<style>
+.season .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:48px;align-items:start}
+.big{font-family:Oswald,Arial,sans-serif;font-size:clamp(48px,8vw,84px);line-height:1;color:var(--sea);font-weight:600;margin-bottom:10px}
+.when{font-weight:700;color:var(--ink);margin-bottom:14px}
+.steps{list-style:none;margin:0;padding:0}
+.steps li{display:grid;grid-template-columns:9em minmax(0,1fr);gap:12px;padding:14px 0;border-bottom:1px solid var(--line);color:var(--soft)}
+.steps li b{color:var(--ink)}
+.steps li.hl{color:var(--ink);font-weight:700}
+.steps li.hl b{color:var(--sea)}
+@media(max-width:820px){.season .grid{grid-template-columns:1fr;gap:20px}.steps li{grid-template-columns:7em minmax(0,1fr)}}
+</style>
+<section class="season" id="temporada"><div class="wrap">
+<h2><span class="es">Un año con el Mundial en casa</span><span class="en">A season with the Worlds at home</span></h2>
+<div class="grid">
+<div>
+<p class="big"><span class="es">Mundial J/80</span><span class="en">J/80 Worlds</span></p>
+<p class="when"><span class="es">Santander · 25 de junio – 3 de julio de 2027</span><span class="en">Santander · 25 June – 3 July 2027</span></p>
+<p class="es">La flota internacional de la clase llega a nuestra bahía. Es la cita más importante de nuestra historia y queremos estar a la altura.</p>
+<p class="en">The class’s international fleet comes to our bay. It is the biggest event in our history and we want to rise to it.</p>
+</div>
+<ul class="steps" id="steps"></ul>
+</div>
+</div></section>
+
+<style>
+.spon{background:#14213D}
+.spon h2{color:#F5F2EC}
+.spon .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.spon .card{background:#1C2E52;border-top-color:#C9A86A}
+.spon h3{color:#F5F2EC}.spon p{color:#BFD0E0}
+.spon .intro{color:#E4ECF4;max-width:44em;margin-bottom:28px;font-size:18px}
+@media(max-width:820px){.spon .row{grid-template-columns:1fr}}
+</style>
+<section class="spon" id="colabora"><div class="wrap">
+<h2><span class="es">Formas de colaborar</span><span class="en">Ways to get involved</span></h2>
+<p class="intro es">Visibilidad en el puerto, en el agua y en redes todo el año, asociada a valores de esfuerzo, equipo y Cantabria, con experiencias reales a bordo para clientes y plantilla.</p>
+<p class="intro en">Year-round visibility in the harbour, on the water and on social media, linked to effort, teamwork and Cantabria, with real on-board experiences for clients and staff.</p>
+<div class="row" id="spon"></div>
+</div></section>
+
+<style>
+.contact .box{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:center}
+.contact .lines{display:grid;gap:12px}
+.contact a.c{display:flex;align-items:center;min-height:56px;padding:0 20px;background:var(--card);border-left:5px solid var(--gold);color:var(--ink);text-decoration:none;font-weight:700;font-size:19px;overflow-wrap:anywhere}
+.contact a.c:focus-visible{outline:3px solid var(--sea)}
+.contact a.c small{display:block;font-weight:400;font-size:13px;color:var(--soft)}
+.contact a.c span{display:block}
+@media(max-width:820px){.contact .box{grid-template-columns:1fr}}
+</style>
+<section class="contact" id="contacto"><div class="wrap"><div class="box">
+<div>
+<h2><span class="es">¿Navegamos juntos?</span><span class="en">Shall we sail together?</span></h2>
+<p class="es">Escríbenos o llámanos y te contamos cómo sumarte al proyecto.</p>
+<p class="en">Email or call us and we will tell you how to join the project.</p>
+</div>
+<div class="lines">
+<a class="c" href="mailto:gestion@cdlacatorce.com"><span><small class="es">Correo</small><small class="en">Email</small>gestion@cdlacatorce.com</span></a>
+<a class="c" href="tel:+34685561059"><span><small class="es">Teléfono</small><small class="en">Phone</small>+34 685 561 059</span></a>
+</div>
+</div></div></section>
+
+<style>
+footer{background:#14213D;color:#BFD0E0;padding:28px 0;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+</style>
+<footer><div class="wrap">
+<span>Club Náutico La Catorce · Santander, Cantabria</span>
+<span class="es">Navegamos juntos llevando Cantabria al mar</span><span class="en">Sailing together, taking Cantabria to sea</span>
+</div></footer>
+
+<script>
+{
+const T=(es,en)=>`<span class="es">${es}</span><span class="en">${en}</span>`;
+const vals=[
+['Pasión','Passion','Navegamos porque nos gusta. Esa ilusión nos saca al agua cada sábado.','We sail because we love it. That drive gets us on the water every Saturday.'],
+['Trabajo en equipo','Teamwork','En un J/80 nadie gana solo: cada maniobra sale porque cinco personas se entienden.','Nobody wins alone on a J/80: every manoeuvre works because five people move as one.'],
+['Constancia','Consistency','Entrenamos todo el año. Los resultados llegan con horas de agua.','We train all year round. Results come from hours on the water.'],
+['Exigencia','High standards','Revisamos cada regata, aprendemos del error y buscamos el siguiente paso.','We review every race, learn from mistakes and look for the next step.'],
+['Respeto al mar','Respect for the sea','Deportividad con los rivales y cuidado del entorno.','Fair play with our rivals and care for the environment.'],
+['Orgullo de Cantabria','Pride in Cantabria','Somos de aquí y lo llevamos a bordo en cada regata.','We are from here and we carry it on board in every race.']];
+document.getElementById('vals').innerHTML=vals.map(v=>`<div class="card"><h3>${T(v[0],v[1])}</h3><p>${T(v[2],v[3])}</p></div>`).join('');
+
+const acts=[
+['Competición','Racing','Monotipo J/80, cruceros IRC y vela ligera en Vaurien, de las regatas de bahía a la altura del Cantábrico.','J/80 one-design, IRC cruisers and Vaurien dinghies, from bay races to Cantabrian offshore events.'],
+['Entrenamiento','Training','Salidas todo el año: maniobras, trimado, salidas y táctica.','Sessions all year: manoeuvres, trimming, starts and tactics.'],
+['Experiencias a bordo','On-board experiences','Bautismos de vela y jornadas para empresas, colaboradores e invitados.','Try-sailing days and outings for companies, partners and guests.'],
+['Divulgación','Outreach','Contenido en redes, charlas y eventos para acercar la vela a más gente.','Social media, talks and events that bring sailing to more people.']];
+document.getElementById('acts').innerHTML=acts.map(v=>`<div class="card"><h3>${T(v[0],v[1])}</h3><p>${T(v[2],v[3])}</p></div>`).join('');
+
+
+
+const regs=[['Regatas de J/80','J/80 racing','Bahía de Santander, toda la temporada','Santander Bay, all season'],['IRC en Santander','IRC in Santander','Circuito de cruceros del RCMS','RCMS cruiser circuit'],['50+ y 100+ millas','50+ and 100+ miles','Regatas de altura del verano','Summer offshore races'],['Copa Castro','Copa Castro','Getxo–Castro Urdiales, septiembre','Getxo–Castro Urdiales, September'],['100 Millas de Laredo','Laredo 100 Miles','Altura con salida en Laredo','Offshore race from Laredo'],['Copa Asturias','Copa Asturias','Cruceros en aguas asturianas','Cruiser racing off Asturias'],['Copa Vizcaya','Copa Vizcaya','Cruceros en aguas de Bizkaia','Cruiser racing off Biscay'],['Vela ligera','Dinghy racing','Vaurien y Snipe. En 2027: Campeonato de España de Vaurien y Copa de España de Snipe en Castro','Vaurien and Snipe. In 2027: Vaurien Spanish Championship and Snipe Spanish Cup in Castro'],['Mundial J/80 2027','J/80 Worlds 2027','Santander, 25 jun – 3 jul','Santander, 25 Jun – 3 Jul']];
+document.getElementById('regs').innerHTML=regs.map(r=>`<div><b>${T(r[0],r[1])}</b><span>${T(r[2],r[3])}</span></div>`).join('');
+const fleet=[['spaco1.jpg','SPACO · ESP-946','J/80 · monotipo','J/80 · one-design','8 m, 4–5 tripulantes. Regatas de bahía y Mundial 2027.','8 m, crew of 4–5. Bay racing and the 2027 Worlds.','El SPACO navegando en regata'],['alalunga1.jpg','ALALUNGA · ESP-10829','MMW 33 · crucero IRC','MMW 33 · IRC cruiser','9,96 m, 7 tripulantes. Circuito IRC y regatas de altura del Cantábrico, gracias a su armador y patrón, Fernando Rodríguez.','9.96 m, crew of 7. IRC circuit and Cantabrian offshore races, thanks to her owner and skipper, Fernando Rodríguez.','El Alalunga ciñendo en la bahía'],['vaurien_spi.jpg','VAURIEN · ESP-35816','Vela ligera','Dinghy','Dos tripulantes. Para entrenar y acercar la vela a nuevos regatistas.','Two-handed. For training and bringing new sailors in.','Un Vaurien navegando en la bahía']];
+document.getElementById('fleet').innerHTML=fleet.map(f=>`<article><img src="${f[0]}" alt="${f[6]}" loading="lazy"><div><h3>${f[1]}</h3><p class="t">${T(f[2],f[3])}</p><p>${T(f[4],f[5])}</p></div></article>`).join('');
+const junta=[
+['Santiago Palazuelos Botella','Presidente','President','Representa al club ante instituciones, federaciones y colaboradores.','Represents the club to institutions, federations and partners.'],
+['Eugenio Vázquez Ruiz','Vicepresidente','Vice-president','Lleva los proyectos, el patrocinio y la comunicación del club.','Leads projects, sponsorship and communications.'],
+['Johannes Raggio Llorente','Secretario','Secretary','Se ocupa de la documentación, las actas y la gestión del día a día.','Handles paperwork, minutes and day-to-day running.'],
+['José Antonio Tejera Cuesta','Tesorero','Treasurer','Lleva las cuentas y el presupuesto de la temporada.','Keeps the accounts and the season budget.'],
+['Francisco «Paco» Rodríguez Bezanilla','Vocal · patrón del SPACO','Board member · SPACO helmsman','Dirige la parte deportiva: entrenamientos, táctica y vela ligera.','Runs the sporting side: training, tactics and dinghy sailing.'],
+['Óscar Fabuel Santos','Vocal','Board member','Apoya a la junta y a la tripulación en regatas y eventos.','Supports the board and crew at regattas and events.'],
+['Jesper Hoeg Bejer','Socio fundador','Founding member','Tripulante habitual en las regatas del club.','Regular crew at the club’s regattas.'],
+['Fernando Rodríguez','Armador y patrón del Alalunga','Alalunga owner and skipper','Al frente del Alalunga en el circuito IRC y las regatas de altura.','At the helm of Alalunga on the IRC circuit and offshore races.']];
+document.getElementById('junta').innerHTML=junta.map(j=>`<div><b>${j[0]}</b><em>${T(j[1],j[2])}</em><span>${T(j[3],j[4])}</span></div>`).join('');
+
+const steps=[
+['Todo el año','All year','Regatas de J/80 en la bahía y circuito IRC de Santander','J/80 bay racing and the Santander IRC circuit',0],
+['Primavera','Spring','Puesta a punto de los barcos y trofeos autonómicos','Boat preparation and regional trophies',0],
+['25 jun – 3 jul','25 Jun – 3 Jul','Campeonato del Mundo J/80, Santander','J/80 World Championship, Santander',1],
+['Verano','Summer','Altura 50+ y 100+ millas, 100 Millas de Laredo, Copa Asturias y Copa Vizcaya','50+ and 100+ mile races, Laredo 100 Miles, Copa Asturias and Copa Vizcaya',0],
+['Septiembre','September','Copa Castro, de Getxo a Castro Urdiales','Copa Castro, Getxo to Castro Urdiales',0],
+['Vela ligera','Dinghies','Campeonato de España de Vaurien y Copa de España de Snipe en Castro Urdiales','Vaurien Spanish Championship and Snipe Spanish Cup in Castro Urdiales',0]];
+document.getElementById('steps').innerHTML=steps.map(s=>`<li${s[4]?' class="hl"':''}><b>${T(s[0],s[1])}</b><span>${T(s[2],s[3])}</span></li>`).join('');
+
+const spon=[
+['Patrocinador principal','Main sponsor','Nombre e imagen en el casco, las velas y la equipación, en todas las regatas y contenidos.','Name and branding on the hull, sails and kit, at every race and in all content.'],
+['Colaborador','Partner','Logotipo en el barco y en redes, experiencias a bordo y presencia en eventos.','Logo on the boat and social media, on-board experiences and presence at events.'],
+['Amigo del club','Friend of the club','Apoyo puntual a una regata, material o servicios, con agradecimiento en redes.','One-off support for a regatta, equipment or services, thanked on social media.']];
+document.getElementById('spon').innerHTML=spon.map(v=>`<div class="card"><h3>${T(v[0],v[1])}</h3><p>${T(v[2],v[3])}</p></div>`).join('');
+
+const setLang=l=>{document.documentElement.dataset.lang=l;document.documentElement.lang=l;
+document.getElementById('b-es').setAttribute('aria-pressed',l==='es');document.getElementById('b-en').setAttribute('aria-pressed',l==='en');
+try{localStorage.setItem('lang',l)}catch(e){}};
+document.getElementById('b-es').addEventListener('click',()=>setLang('es'));
+document.getElementById('b-en').addEventListener('click',()=>setLang('en'));
+let saved=null;try{saved=localStorage.getItem('lang')}catch(e){}
+if(saved==='en')setLang('en');
+}
+</script>
+</body>
+</html>
