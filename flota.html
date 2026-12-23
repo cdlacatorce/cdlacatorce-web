@@ -108,7 +108,7 @@ td+td{text-align:right;font-weight:700;color:var(--ink)}
 <select id="f-motivo" name="motivo">
 <option value="Patrocinio" data-en="Sponsorship">Patrocinio</option>
 <option value="Colaboración" data-en="Partnership">Colaboración</option>
-<option value="Navegar con el club" data-en="Sailing with the club">Navegar con el club</option>
+<option value="Hacerme socio" data-en="Becoming a member">Hacerme socio</option>
 <option value="Otro" data-en="Other">Otro</option>
 </select>
 <label for="f-mensaje"><span class="es">Mensaje</span><span class="en">Message</span></label>
@@ -168,9 +168,10 @@ const steps=[
 (document.getElementById('steps')||{}).innerHTML=steps.map(s=>`<li${s[4]?' class="hl"':''}><b>${T(s[0],s[1])}</b><span>${T(s[2],s[3])}</span></li>`).join('');
 
 const spon=[
-['Patrocinador principal','Main sponsor','Nombre e imagen en el casco, las velas y la equipación, en todas las regatas y contenidos.','Name and branding on the hull, sails and kit, at every race and in all content.'],
-['Colaborador','Partner','Logotipo en el barco y en redes, experiencias a bordo y presencia en eventos.','Logo on the boat and social media, on-board experiences and presence at events.'],
-['Amigo del club','Friend of the club','Apoyo puntual a una regata, material o servicios, con agradecimiento en redes.','One-off support for a regatta, equipment or services, thanked on social media.']];
+['Patrocinio','Sponsorship','Tu marca en el casco, las velas y la equipación, en cada regata y en cada publicación del club. Una presencia constante en el agua, en el puerto y en redes, con un plan a medida y resultados que te contamos.','Your brand on the hull, sails and kit, at every regatta and in every club post. Constant presence on the water, in the harbour and online, with a tailored plan and results we report back.'],
+['Colaborador','Partner','Para empresas que quieren sumarse sin un gran compromiso: logotipo en el barco y en redes, jornadas a bordo para tu equipo o tus clientes y presencia en nuestros eventos.','For companies that want to join in without a big commitment: logo on the boat and online, days on board for your team or clients, and presence at our events.'],
+['Amigo del club','Friend of the club','Un apoyo puntual, en material, servicios o en una regata concreta. Lo agradecemos en redes y te invitamos a vivir una jornada de vela con nosotros.','One-off support with equipment, services or a specific regatta. We thank you online and invite you to spend a day sailing with us.'],
+['Nuevos socios','New members','¿Te gusta navegar? Buscamos tripulantes con ganas de aprender y de competir, tengas o no experiencia. Entrena con nosotros, sal a regatear y forma parte del equipo.','Love sailing? We are looking for crew keen to learn and race, with or without experience. Train with us, go racing and become part of the team.']];
 (document.getElementById('spon')||{}).innerHTML=spon.map(v=>`<div class="card"><h3>${T(v[0],v[1])}</h3><p>${T(v[2],v[3])}</p></div>`).join('');
 
 const setLang=l=>{document.documentElement.dataset.lang=l;document.documentElement.lang=l;
