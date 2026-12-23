@@ -115,7 +115,7 @@ nav a{flex:none}nav a[aria-current=page]{color:#fff;box-shadow:inset 0 -3px 0 #C
 <a href="historia.html"><img src="alalunga_spi.jpg" alt="" loading="lazy"><div><h3><span class="es">Historia</span><span class="en">Our story</span></h3><p class="es">Cómo nació La Catorce y nuestra imagen.</p><p class="en">How La Catorce began, and our colours.</p></div></a>
 <a href="flota.html"><img src="alalunga1.jpg" alt="" loading="lazy"><div><h3><span class="es">Flota</span><span class="en">Fleet</span></h3><p class="es">J/80, crucero IRC y vela ligera.</p><p class="en">J/80, IRC cruiser and dinghy.</p></div></a>
 <a href="regatas.html"><img src="vaurien_flota.jpg" alt="" loading="lazy"><div><h3><span class="es">Regatas</span><span class="en">Racing</span></h3><p class="es">Calendario y temporada 2027.</p><p class="en">Calendar and the 2027 season.</p></div></a>
-<a href="equipo.html"><img src="spaco1.jpg" alt="" loading="lazy"><div><h3><span class="es">Equipo</span><span class="en">Crew</span></h3><p class="es">Quién es quién en el club.</p><p class="en">Who’s who at the club.</p></div></a>
+<a href="equipo.html"><img src="spaco1.jpg" alt="" loading="lazy"><div><h3><span class="es">Equipo</span><span class="en">Crew</span></h3><p class="es">Las personas que mueven el club.</p><p class="en">The people behind the club.</p></div></a>
 </div>
 </div></section>
 <style>
@@ -200,14 +200,9 @@ const regs=[['Regatas de J/80','J/80 racing','Bahía de Santander, toda la tempo
 const fleet=[['spaco1.jpg','SPACO · ESP-946','J/80 · monotipo','J/80 · one-design','8 m, 4–5 tripulantes. Regatas de bahía y Mundial 2027.','8 m, crew of 4–5. Bay racing and the 2027 Worlds.','El SPACO navegando en regata'],['alalunga1.jpg','ALALUNGA · ESP-10829','MMW 33 · crucero IRC','MMW 33 · IRC cruiser','9,96 m, 7 tripulantes. Circuito IRC y regatas de altura del Cantábrico, gracias a su armador y patrón, Fernando Rodríguez.','9.96 m, crew of 7. IRC circuit and Cantabrian offshore races, thanks to her owner and skipper, Fernando Rodríguez.','El Alalunga ciñendo en la bahía'],['vaurien_spi.jpg','VAURIEN · ESP-35816','Vela ligera','Dinghy','Dos tripulantes. Para entrenar y acercar la vela a nuevos regatistas.','Two-handed. For training and bringing new sailors in.','Un Vaurien navegando en la bahía']];
 (document.getElementById('fleet')||{}).innerHTML=fleet.map(f=>`<article><img src="${f[0]}" alt="${f[6]}" loading="lazy"><div><h3>${f[1]}</h3><p class="t">${T(f[2],f[3])}</p><p>${T(f[4],f[5])}</p></div></article>`).join('');
 const junta=[
-['Santiago Palazuelos Botella','Presidente','President','Representa al club ante instituciones, federaciones y colaboradores.','Represents the club to institutions, federations and partners.'],
-['Eugenio Vázquez Ruiz','Vicepresidente','Vice-president','Lleva los proyectos, el patrocinio y la comunicación del club.','Leads projects, sponsorship and communications.'],
-['Johannes Raggio Llorente','Secretario','Secretary','Se ocupa de la documentación, las actas y la gestión del día a día.','Handles paperwork, minutes and day-to-day running.'],
-['José Antonio Tejera Cuesta','Tesorero','Treasurer','Lleva las cuentas y el presupuesto de la temporada.','Keeps the accounts and the season budget.'],
-['Francisco «Paco» Rodríguez Bezanilla','Vocal · patrón del SPACO','Board member · SPACO helmsman','Dirige la parte deportiva: entrenamientos, táctica y vela ligera.','Runs the sporting side: training, tactics and dinghy sailing.'],
-['Óscar Fabuel Santos','Vocal','Board member','Apoya a la junta y a la tripulación en regatas y eventos.','Supports the board and crew at regattas and events.'],
-['Jesper Hoeg Bejer','Socio fundador','Founding member','Tripulante habitual en las regatas del club.','Regular crew at the club’s regattas.'],
-['Fernando Rodríguez','Armador y patrón del Alalunga','Alalunga owner and skipper','Al frente del Alalunga en el circuito IRC y las regatas de altura.','At the helm of Alalunga on the IRC circuit and offshore races.']];
+['Santiago Palazuelos Botella','Presidente','President','La cara del club ante instituciones y colaboradores. Viene del mundo de las finanzas y la cooperación internacional, y hoy se dedica a la gestión medioambiental.','The club’s face to institutions and partners. A background in finance and international aid, now working in environmental management.'],
+['Francisco «Paco» Rodríguez Bezanilla','Patrón del SPACO','SPACO helmsman','Entrenador y regatista de toda la vida. Ha formado campeones y dirige la parte deportiva del club: entrenamientos, táctica y vela ligera.','A lifelong coach and racer who has trained champions. He leads the club’s sporting side: training, tactics and dinghies.'],
+['Eugenio Vázquez Ruiz','Vicepresidente','Vice-president','Alpinista y regatista. Une su experiencia en negocio internacional con el patrocinio y la comunicación del club.','Mountaineer and sailor. He brings international business experience to the club’s sponsorship and communications.']];
 (document.getElementById('junta')||{}).innerHTML=junta.map(j=>`<div><b>${j[0]}</b><em>${T(j[1],j[2])}</em><span>${T(j[3],j[4])}</span></div>`).join('');
 
 const steps=[
